@@ -1,0 +1,30 @@
+{
+ "build": 42,
+ "name": "0.7.310",
+ "file": "gilehri-42.bin",
+ "size": 41678440,
+ "iv": "b577295ccc15ed0f79f56f4fdeb27917",
+ "sha256": "c6cdc9561306d580de60398730934d15fd14b101e3523b6629f5c2b42745e02f",
+ "news": {
+  "big": true,
+  "changes": [
+   "A new home page: the squirrel keeps running, with a search bar and Settings. Pull up, or tap the arrow, for the shelf",
+   "Hold a screenshot in the picker to see all of it before you pick it",
+   "Tough nuts: “Write your own” is now a big button. Swipe left for Later, up for Nothing here, right for Yes",
+   "Five shelf colours: Brown, Navy, Maroon, Violet and Olive",
+   "A film’s card takes its colour from its poster",
+   "Hold a film on the shelf to choose its cover or its spine",
+   "Fix the match warns you when the two films are nothing alike, and offers to keep both",
+   "The donate button is now a small nut on the first plank",
+   "Animations in Settings: Smooth, or Basic to save battery",
+   "An update can also be saved to Downloads, if the usual way is blocked"
+  ],
+  "try": [
+   "Open the app. Does the squirrel run smoothly, and does the shelf follow your finger?",
+   "Hold a screenshot in the picker. Does the whole picture show?",
+   "Swipe a few tough nuts. Do the new directions feel right?",
+   "Fix a match with a completely different film, swap them, then tap Keep it",
+   "Leave home open for a few minutes. Does the phone get warm?"
+  ]
+ }
+}
