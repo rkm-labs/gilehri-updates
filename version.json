@@ -1,0 +1,25 @@
+{
+ "build": 64,
+ "name": "0.8.420",
+ "file": "gilehri-64.bin",
+ "size": 42231057,
+ "iv": "933fedfd1feb39e0ccf7a65310868b47",
+ "sha256": "62bc8355cf8be4bfc2a47a8878fc03fa2197fa279515ff6f4767ffaab7ba03fa",
+ "news": {
+  "big": true,
+  "changes": [
+   "Meet Kharu. She runs on home, talks when you hold her, and strolls along your racks",
+   "Racks: move them, hide them, make your own, and drag films along them",
+   "Backup: save your whole shelf in one locked file, and bring it back on any phone",
+   "Removing asks first, and removed films wait behind the shelf for 30 days",
+   "Search finds Dune 3, asks TMDB for new films, and always offers a way in",
+   "Looks and motion: change or switch off every look and movement"
+  ],
+  "try": [
+   "Save a backup file before anything else. Does it say saved and checked?",
+   "Hold Kharu a few times. Does she stay sharp while the page blurs?",
+   "Stay on the shelf for half a minute. Does she move like a squirrel?",
+   "Drag a film along its rack. Does it go where you want?"
+  ]
+ }
+}
